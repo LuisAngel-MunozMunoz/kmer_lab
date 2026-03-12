@@ -9,6 +9,15 @@ if not seq:
     print ("Error, la secuencia esta vacia")
     exit(1)
 
+# Ver que solo haya ATCG
+for nucleotido in seq:
+    if nucleotido not in "ATCG" :
+        print(f"El caracter {nucleotido} no es valido")
+        exit(1)
+
+# Si la secuencia tiene espacios
+seq = seq.replace(" ","")
+
 # 2. Leer el valor de k
 k = int(input("valor de k (int): "))
 
